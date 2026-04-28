@@ -1,0 +1,7 @@
+{
+    "title":       "Okiro Template Addon",
+    "type":        "ServerContent",
+    "tags":        ["fun"],
+    "ignore":      [".git/*", "*.psd", "*.md"],
+    "description": "Скелет нового аддона Okiro. Замени Template / template на имя своего модуля."
+}

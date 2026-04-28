@@ -1,0 +1,7 @@
+{
+    "title":       "Okiro Main System",
+    "type":        "ServerContent",
+    "tags":        ["roleplay", "fun"],
+    "ignore":      [".git/*", "*.psd", "*.md", "src/*"],
+    "description": "Ядро Okiro Beta. Конфиги классов/рангов/магии, формат денег, базовые хуки боли, паррирование, спавн-меню для админов, окно покупок реролл-токенов.\nNamespace: OKIRO.MS\nЗависимости: _okiro_tlib, glibs (через OKIRO.TLib и SUI/MSD UI)\nВерсия: 1.0.0"
+}
