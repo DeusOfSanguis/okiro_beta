@@ -1,0 +1,7 @@
+{
+    "title":       "LOTM — Lord of the Mysteries Combat Framework",
+    "type":        "ServerContent",
+    "tags":        ["fun", "roleplay"],
+    "ignore":      [".git/*", "*.psd", "*.md"],
+    "description": "Боевой фреймворк со способностями, продвинутыми хитбоксами, кейбиндами (F4) и UI.\nNamespace: LOTM\nЗависимости: нет (опционально использует OKIRO.TLib для уведомлений).\nВерсия: 1.0.0\n\nAPI: см. README.md и API.md."
+}

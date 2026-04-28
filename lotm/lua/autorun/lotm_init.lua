@@ -18,6 +18,10 @@ if SERVER then AddCSLuaFile("lotm/core/sh_hitbox_advanced.lua") end
 include("lotm/core/sh_attack_system.lua")
 if SERVER then AddCSLuaFile("lotm/core/sh_attack_system.lua") end
 
+-- Авто-загрузчик способностей (canonical layout: abilities/<name>/{sh,sv,cl}_*.lua)
+include("lotm/core/sh_ability_loader.lua")
+if SERVER then AddCSLuaFile("lotm/core/sh_ability_loader.lua") end
+
 -- Загрузка старых систем (совместимость)
 if SERVER then
     include("lotm/core/sv_hitbox.lua")
